@@ -1,0 +1,2 @@
+Welcome to the Hyper-Upload-Server wiki!
+This is an super file upload server, support over 4GB superlarge file upload and break point renew, support Windows and Linux server platform, support arbitrary format of file upload, especially suitable for large video site applications. The single server supports 1000 concurrent uploading processes, supporting mainstream browsers on PC and smart phone.
