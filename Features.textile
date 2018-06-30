@@ -1,0 +1,14 @@
+1.The Hyper Upload Server is designed by asynchronous I/O and has high performance I/O processing capability, especially for super file uploading.
+2.The Hyper Upload Server adopts efficient memory allocation technology to minimize the memory cost during operation.
+3.Fully implemented by standard protocol, so it is compatible with almost all PC and mobile browser.
+4.The Hyper Upload Server is written by C++ language. It has no limitation on the size of uploaded files and is born to support super file uploading. While other file upload server based on PHP and JAVA technology is incapable of supporting large file uploads, and can not exceed the bottleneck of 2GB's largest file size.
+5.The Hyper Upload Server uses no buffering and instant write mode, upload data and write to the disk is only one step. Different from PHP, JAVA and other technology that needs two steps to write.
+6.The Hyper Upload Server can be compiled and run across platforms, supporting Windows and Linux platforms.
+7.High performance, single server supports 1000 concurrent upload processes.
+8.File size is not restricted, support for over 4GB file upload.
+9.The client support HTTP standard protocol.
+10.Support breakpoint renewal, the upload progress isn't affecter by broken network or browser restart.
+11.Support upload progress display in real time on HTML5 browsers.
+12.Support upload progress display in IE8 or above browser.
+13.Support view client online connection, Method: http://ip:port/lists
+14.Compatible with multiple mainstream browsers, including Chrome, Firefox, Safari, IE, Opera, Edge.
