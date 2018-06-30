@@ -1,0 +1,44 @@
+<b>The first step:</b> <br>
+Decompress files to a hard disk directory, such as d:\UploadServer.
+<br>
+<b>The second step:</b> <br>
+Modify the configuration file 'd:\UploadServer\conf\config.xml',
+Change all the directories that dir= variables are directed to the real directory on the hard disk. If not, create them by configuration file.
+<br>
+<b>The third step:</b> <br>
+Install the service
+In windows,you can Open the command prompt through the CMD command, then execute the following commands:<br>
+d: 
+<br>
+cd UploadServer
+<br>
+HYFileServer.exe -i
+<br>
+In Linux,you can execute the following commands
+<br>
+./hyupdsrv 
+<br>
+If you want to use it as a daemon, please execute:
+<br>
+./hyupdsrv -d
+<br>
+<b>The fourth step: </b> <br>
+Start the service.
+<br>
+In windows you can find 'Hyper Http Upload Service' then start it.
+<br>
+In linux you can  execute the following command.
+<br>
+./hyupdsrv 
+<br>
+<b>The fifth step: </b> <br>
+Enter http://127.0.0.1:8080 in browser to see if the server running correctly.
+<br>
+If the upload page is normal, the installation is successful.then you can upload your file with it.
+<br>
+If you want to access the upload server on other hosts, please replace 127.0.0.1 with the IP address of the server in browsers.
+<br>
+If the external machine can't access the server, please check the settings of the firewall to see if the default 8080 port is opened.
+<br>
+<b>The sixth step:</b> <br>
+To further understand the uploading server, please check the d:\UploadServer\doc\ to read the upload server's manual file.
