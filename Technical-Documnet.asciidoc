@@ -1,0 +1,1 @@
+Please check the manual in the ./doc catalog.
